@@ -1,0 +1,147 @@
+{
+ "42": {
+  "candidate_seed_test": 42,
+  "candidate_seed_validation": 142,
+  "tie_seed_test": 49,
+  "tie_seed_validation": 149,
+  "member_seeds_original": {
+   "SME": 42,
+   "BPR-MF2 (RKD)": 43,
+   "RAR (IAN)": 44,
+   "TPDC": 45,
+   "CE": 46
+  },
+  "bpr_mf_baseline_seed_original": 52,
+  "member_seeds_non_overlapping": {
+   "SME": 304200,
+   "BPR-MF2 (RKD)": 304201,
+   "RAR (IAN)": 304202,
+   "TPDC": 304203,
+   "CE": 304204
+  },
+  "bpr_mf_baseline_seed_non_overlapping": 304210,
+  "identical_configuration_bpr_seeds": [
+   204200,
+   204201,
+   204202,
+   204203,
+   204204
+  ]
+ },
+ "43": {
+  "candidate_seed_test": 43,
+  "candidate_seed_validation": 143,
+  "tie_seed_test": 50,
+  "tie_seed_validation": 150,
+  "member_seeds_original": {
+   "SME": 43,
+   "BPR-MF2 (RKD)": 44,
+   "RAR (IAN)": 45,
+   "TPDC": 46,
+   "CE": 47
+  },
+  "bpr_mf_baseline_seed_original": 53,
+  "member_seeds_non_overlapping": {
+   "SME": 304300,
+   "BPR-MF2 (RKD)": 304301,
+   "RAR (IAN)": 304302,
+   "TPDC": 304303,
+   "CE": 304304
+  },
+  "bpr_mf_baseline_seed_non_overlapping": 304310,
+  "identical_configuration_bpr_seeds": [
+   204300,
+   204301,
+   204302,
+   204303,
+   204304
+  ]
+ },
+ "44": {
+  "candidate_seed_test": 44,
+  "candidate_seed_validation": 144,
+  "tie_seed_test": 51,
+  "tie_seed_validation": 151,
+  "member_seeds_original": {
+   "SME": 44,
+   "BPR-MF2 (RKD)": 45,
+   "RAR (IAN)": 46,
+   "TPDC": 47,
+   "CE": 48
+  },
+  "bpr_mf_baseline_seed_original": 54,
+  "member_seeds_non_overlapping": {
+   "SME": 304400,
+   "BPR-MF2 (RKD)": 304401,
+   "RAR (IAN)": 304402,
+   "TPDC": 304403,
+   "CE": 304404
+  },
+  "bpr_mf_baseline_seed_non_overlapping": 304410,
+  "identical_configuration_bpr_seeds": [
+   204400,
+   204401,
+   204402,
+   204403,
+   204404
+  ]
+ },
+ "45": {
+  "candidate_seed_test": 45,
+  "candidate_seed_validation": 145,
+  "tie_seed_test": 52,
+  "tie_seed_validation": 152,
+  "member_seeds_original": {
+   "SME": 45,
+   "BPR-MF2 (RKD)": 46,
+   "RAR (IAN)": 47,
+   "TPDC": 48,
+   "CE": 49
+  },
+  "bpr_mf_baseline_seed_original": 55,
+  "member_seeds_non_overlapping": {
+   "SME": 304500,
+   "BPR-MF2 (RKD)": 304501,
+   "RAR (IAN)": 304502,
+   "TPDC": 304503,
+   "CE": 304504
+  },
+  "bpr_mf_baseline_seed_non_overlapping": 304510,
+  "identical_configuration_bpr_seeds": [
+   204500,
+   204501,
+   204502,
+   204503,
+   204504
+  ]
+ },
+ "46": {
+  "candidate_seed_test": 46,
+  "candidate_seed_validation": 146,
+  "tie_seed_test": 53,
+  "tie_seed_validation": 153,
+  "member_seeds_original": {
+   "SME": 46,
+   "BPR-MF2 (RKD)": 47,
+   "RAR (IAN)": 48,
+   "TPDC": 49,
+   "CE": 50
+  },
+  "bpr_mf_baseline_seed_original": 56,
+  "member_seeds_non_overlapping": {
+   "SME": 304600,
+   "BPR-MF2 (RKD)": 304601,
+   "RAR (IAN)": 304602,
+   "TPDC": 304603,
+   "CE": 304604
+  },
+  "bpr_mf_baseline_seed_non_overlapping": 304610,
+  "identical_configuration_bpr_seeds": [
+   204600,
+   204601,
+   204602,
+   204603,
+   204604
+  ]
+ }
+}
