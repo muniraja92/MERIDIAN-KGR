@@ -1,0 +1,18 @@
+{
+ "preprocess_split": 36.85,
+ "kg_build": 43.15,
+ "sme_propagation": 1.01,
+ "rar_refinement": 0.22,
+ "tpdc_drift": 0.45,
+ "ce_similarity": 1.12,
+ "ce_smoothing": 0.04,
+ "sampled_scoring_one_model": 0.04,
+ "ensemble_selection": 2.47,
+ "full_scoring_one_model": 0.05,
+ "itemknn_similarity": 0.58,
+ "ease_fit": 2.68,
+ "lightgcn_seconds_per_epoch": [
+  25.1,
+  26.7
+ ]
+}
